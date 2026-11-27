@@ -1,0 +1,31 @@
+{
+  "lanes": {
+    "l1": [
+      "pre",
+      "rear"
+    ],
+    "l2": [
+      "pre",
+      "rear"
+    ]
+  },
+  "recipes": {
+    "yard": {
+      "pre_s": 4,
+      "rear_s": 6,
+      "min_lps": 8,
+      "max_ntu": 100
+    },
+    "excavation": {
+      "pre_s": 6,
+      "rear_s": 8,
+      "min_lps": 12,
+      "max_ntu": 70
+    }
+  },
+  "watertank": {
+    "min_l": 80,
+    "flow_budget_lps": 19
+  },
+  "max_switch_chatter_s": 2
+}

@@ -1,0 +1,26 @@
+{"received": 0, "kind": "water", "source": "tank", "data": {"gen": 1, "at": 0, "level": 255, "ntu": 59, "available_lps": 19}}
+{"received": 2, "kind": "vehicle", "source": "desk", "data": {"id": "tr1", "zone": "excavation", "axles": 3, "load": "rock"}}
+{"received": 3, "kind": "vehicle", "source": "desk", "data": {"id": "tr2", "zone": "yard", "axles": 3, "load": "clay"}}
+{"received": 5, "kind": "lane_ack", "source": "l1", "data": {"assignment": "a1", "vehicle": "tr1", "boot": 6}}
+{"received": 7, "kind": "section_switch", "source": "l1", "data": {"assignment": "a1", "at": 7, "section": "pre", "state": "entered", "boot": 6, "seq": 2}}
+{"received": 10, "kind": "water", "source": "tank", "data": {"gen": 1, "at": 9, "level": 210, "ntu": 62, "available_lps": 19}}
+{"received": 11, "kind": "flow", "source": "l1", "data": {"at": 10, "section": "pre", "lps": 13, "boot": 6, "seq": 4}}
+{"received": 13, "kind": "flow", "source": "l1", "data": {"at": 12, "section": "pre", "lps": 13, "boot": 6, "seq": 8}}
+{"received": 14, "kind": "section_switch", "source": "l1", "data": {"assignment": "a1", "at": 13, "section": "rear", "state": "entered", "boot": 6, "seq": 9}}
+{"received": 15, "kind": "section_switch", "source": "l1", "data": {"assignment": "a1", "at": 14, "section": "pre", "state": "entered", "boot": 6, "seq": 10}}
+{"received": 17, "kind": "water", "source": "tank", "data": {"gen": 1, "at": 15, "level": 149, "ntu": 88, "available_lps": 18}}
+{"received": 18, "kind": "offline", "source": "l1", "data": {"boot": 6}}
+{"received": 19, "kind": "lane_ack", "source": "l2", "data": {"assignment": "a2", "vehicle": "tr2", "boot": 2}}
+{"received": 21, "kind": "rain_feed", "source": "tank", "data": {"at": 19, "added_l": 72}}
+{"received": 23, "kind": "filter_applied", "source": "tank", "data": {"gen": 2, "at": 22, "bypass": false}}
+{"received": 24, "kind": "water", "source": "tank", "data": {"gen": 2, "at": 23, "level": 221, "ntu": 62, "available_lps": 19}}
+{"received": 27, "kind": "section_switch", "source": "l1", "data": {"assignment": "a1", "at": 22, "section": "rear", "state": "entered", "boot": 6, "seq": 15}}
+{"received": 28, "kind": "flow", "source": "l1", "data": {"at": 25, "section": "rear", "lps": 13, "boot": 6, "seq": 17}}
+{"received": 30, "kind": "flow", "source": "l1", "data": {"at": 14, "section": "rear", "lps": 12, "boot": 6, "seq": 12}}
+{"received": 32, "kind": "section_switch", "source": "l2", "data": {"assignment": "a2", "at": 30, "section": "pre", "state": "entered", "boot": 2, "seq": 3}}
+{"received": 35, "kind": "flow", "source": "l1", "data": {"at": 33, "section": "rear", "lps": 12, "boot": 6, "seq": 19}}
+{"received": 39, "kind": "section_switch", "source": "l1", "data": {"assignment": "a1", "at": 35, "section": "rear", "state": "left", "boot": 6, "seq": 20}}
+{"received": 43, "kind": "vehicle", "source": "desk", "data": {"id": "tr3", "zone": "excavation", "axles": 2, "load": "soil"}}
+{"received": 45, "kind": "section_switch", "source": "l2", "data": {"assignment": "a2", "at": 43, "section": "rear", "state": "entered", "boot": 2, "seq": 6}}
+{"received": 50, "kind": "flow", "source": "l2", "data": {"at": 45, "section": "rear", "lps": 9, "boot": 2, "seq": 8}}
+{"received": 53, "kind": "section_switch", "source": "l2", "data": {"assignment": "a2", "at": 51, "section": "rear", "state": "left", "boot": 2, "seq": 10}}
